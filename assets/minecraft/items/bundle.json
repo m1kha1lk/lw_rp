@@ -801,28 +801,43 @@
       }
     ],
     "fallback": {
-      "type": "minecraft:condition",
-      "property": "minecraft:bundle/has_selected_item",
-      "on_true": {
-        "type": "minecraft:composite",
-        "models": [
-          {
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:condition",
+          "on_false": {
             "type": "minecraft:model",
-            "model": "minecraft:item/bundle_open_back"
+            "model": "minecraft:item/bundle"
           },
-          {
-            "type": "minecraft:bundle/selected_item"
+          "on_true": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/bundle_open_back"
+              },
+              {
+                "type": "minecraft:bundle/selected_item"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/bundle_open_front"
+              }
+            ]
           },
-          {
-            "type": "minecraft:model",
-            "model": "minecraft:item/bundle_open_front"
-          }
-        ]
-      },
-      "on_false": {
-        "type": "minecraft:model",
-        "model": "minecraft:item/bundle"
+          "property": "minecraft:bundle/has_selected_item"
+        },
+        "when": "gui"
       }
-    }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/bundle"
+    },
+    "property": "minecraft:display_context"
+  }
+}
   }
 }
