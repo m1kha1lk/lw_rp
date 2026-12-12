@@ -9,7 +9,7 @@
         "when": "Сковородка",
         "model": {
             "type": "minecraft:model",
-            "model": "minecraft:item/pan"
+            "model": "minecraft:kurga/pan"
         }
       },
       {

@@ -9,31 +9,188 @@
     },
     "cases": [
       {
-        "when": "Крылья да Винчи",
+        "when": [
+          "Крылья да Винчи",
+          "Da_Vinci Wings"
+        ],
         "model": {
           "type": "minecraft:model",
           "model": "new_format:item/lw/armor/wings/da_vinci_wings/da_vinci_icon"
         }
       },
       {
-        "when": "Крылья дракона энда",
+        "when": [
+          "Крылья дракона энда",
+          "Крылья Дракона Энда",
+          "End Dragon Wings"
+        ],
         "model": {
           "type": "minecraft:model",
           "model": "new_format:item/lw/armor/wings/dragon_wings/dragon_wings_icon"
         }
       },
       {
-        "when": "Крылья Фантома",
+        "when": [
+          "Крылья Фантома",
+          "Phantom wings"
+        ],
         "model": {
           "type": "minecraft:model",
           "model": "new_format:item/lw/armor/wings/phantom_wings/phantom_wings_icon"
         }
       },
       {
-        "when": "Крылья стимпанка",
+        "when": [
+          "Крылья стимпанка",
+          "Крылья Стимпанка",
+          "Steampunk Wings"
+        ],
         "model": {
           "type": "minecraft:model",
           "model": "new_format:item/lw/armor/wings/steampunk_wings/steampunk_wings_icon"
+        }
+      },
+      {
+        "when": [
+          "Плащ",
+          "Cape"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "new_format:item/lw/armor/wings/legacy/cape"
+        }
+      },
+      {
+        "when": [
+          "Крылья кукурузника",
+          "Kukurznik's wings"
+        ],
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:damage",
+          "entries": [
+            {
+              "threshold": 1.0,
+              "model": {
+                "type": "minecraft:model",
+                "model": "new_format:item/lw/armor/wings/legacy/kukuruznik_broken"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "new_format:item/lw/armor/wings/legacy/kukuruznik"
+          }
+        }
+      },
+      {
+        "when": [
+          "Лицензия пилота",
+          "Pilot License"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "new_format:item/lw/armor/wings/legacy/pilot_license"
+        }
+      },
+      {
+        "when": [
+          "Термический Ранец",
+          "Thermal Thruster"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "new_format:item/lw/armor/wings/legacy/thermal_thruster"
+        }
+      },
+      {
+        "when": [
+          "Жёлтый шарф",
+          "Yellow Scarf"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "new_format:item/lw/armor/wings/legacy/yellow_scarf"
+        }
+      },
+      {
+        "when": "Ангельские Элитры",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:damage",
+          "entries": [
+            {
+              "threshold": 0.9976851852,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/elytra"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "new_format:item/bvb/armor/angel/angel_elytra_item"
+          }
+        }
+      },
+      {
+        "when": "Огненные Элитры",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:damage",
+          "entries": [
+            {
+              "threshold": 0.9976851852,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/elytra"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "new_format:item/bvb/armor/fire/fire_elytra_item"
+          }
+        }
+      },
+      {
+        "when": "Скалковые Элитры",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:damage",
+          "entries": [
+            {
+              "threshold": 0.9976851852,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/elytra"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "new_format:item/bvb/armor/sculk/sculk_elytra_item"
+          }
+        }
+      },
+      {
+        "when": "Элитра Огня душ",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:damage",
+          "entries": [
+            {
+              "threshold": 0.9976851852,
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/elytra"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "new_format:item/bvb/armor/soulfire/soulfire_elytra_item"
+          }
         }
       }
     ]

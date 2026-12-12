@@ -740,28 +740,22 @@
           "Pack of cigarettes"
         ],
         "model": {
-          "type": "minecraft:model",
-          "model": "new_format:item/lw/custom_items/cigaretepack/cigarettepack"
-        }
-      },
-      {
-        "when": [
-          "Пачка сиграет пустая",
-          "Pack of cigarettes empty"
-        ],
-        "model": {
-          "type": "minecraft:model",
-          "model": "new_format:item/lw/custom_items/cigaretepack/emptycigarettepack"
-        }
-      },
-      {
-        "when": [
-          "Cigarette casу empty",
-          "Подсигар пустой"
-        ],
-        "model": {
-          "type": "minecraft:model",
-          "model": "new_format:item/lw/custom_items/cigaretepack/emptypodcigar"
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:bundle/fullness",
+          "scale": 1.0,
+          "entries": [
+            {
+              "threshold": 0.01,
+              "model": {
+                "type": "minecraft:model",
+                "model": "new_format:item/lw/custom_items/cigaretepack/cigarettepack"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "new_format:item/lw/custom_items/cigaretepack/emptycigarettepack"
+          }
         }
       },
       {
@@ -770,8 +764,22 @@
           "Подсигар"
         ],
         "model": {
-          "type": "minecraft:model",
-          "model": "new_format:item/lw/custom_items/cigaretepack/podcigar"
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:bundle/fullness",
+          "scale": 1.0,
+          "entries": [
+            {
+              "threshold": 0.01,
+              "model": {
+                "type": "minecraft:model",
+                "model": "new_format:item/lw/custom_items/cigaretepack/podcigar"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "new_format:item/lw/custom_items/cigaretepack/emptypodcigar"
+          }
         }
       },
       {
@@ -801,43 +809,41 @@
       }
     ],
     "fallback": {
-  "model": {
-    "type": "minecraft:select",
-    "cases": [
-      {
-        "model": {
-          "type": "minecraft:condition",
-          "on_false": {
-            "type": "minecraft:model",
-            "model": "minecraft:item/bundle"
+      "type": "minecraft:select",
+      "cases": [
+        {
+          "model": {
+            "type": "minecraft:condition",
+            "on_false": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/bundle"
+            },
+            "on_true": {
+              "type": "minecraft:composite",
+              "models": [
+                {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/bundle_open_back"
+                },
+                {
+                  "type": "minecraft:bundle/selected_item"
+                },
+                {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/bundle_open_front"
+                }
+              ]
+            },
+            "property": "minecraft:bundle/has_selected_item"
           },
-          "on_true": {
-            "type": "minecraft:composite",
-            "models": [
-              {
-                "type": "minecraft:model",
-                "model": "minecraft:item/bundle_open_back"
-              },
-              {
-                "type": "minecraft:bundle/selected_item"
-              },
-              {
-                "type": "minecraft:model",
-                "model": "minecraft:item/bundle_open_front"
-              }
-            ]
-          },
-          "property": "minecraft:bundle/has_selected_item"
-        },
-        "when": "gui"
-      }
-    ],
-    "fallback": {
-      "type": "minecraft:model",
-      "model": "minecraft:item/bundle"
-    },
-    "property": "minecraft:display_context"
-  }
-}
+          "when": "gui"
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/bundle"
+      },
+      "property": "minecraft:display_context"
+    }
   }
 }

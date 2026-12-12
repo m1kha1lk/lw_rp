@@ -2,7 +2,6 @@
   "oversized_in_gui": true,
   "model": {
     "type": "minecraft:select",
-    "oversized_in_gui": true,
     "property": "minecraft:component",
     "component": "minecraft:custom_name",
     "fallback": {

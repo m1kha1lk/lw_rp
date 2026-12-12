@@ -1,0 +1,174 @@
+{
+  "type": "rpt:component",
+  "component": "custom_name",
+  "cases": [
+    {
+      "when": "Крылья да Винчи",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/da_vinci.png"
+      }
+    },
+    {
+      "when": "Da_Vinci Wings",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/da_vinci.png"
+      }
+    },
+    {
+      "when": "Крылья дракона энда",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/dragon_wings.png"
+      }
+    },
+    {
+      "when": "Крылья Дракона Энда",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/dragon_wings.png"
+      }
+    },
+    {
+      "when": "End Dragon Wings",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/dragon_wings.png"
+      }
+    },
+    {
+      "when": "Крылья Фантома",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/phantom_wings.png"
+      }
+    },
+    {
+      "when": "Phantom wings",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/phantom_wings.png"
+      }
+    },
+    {
+      "when": "Крылья стимпанка",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/steampunk_wings.png"
+      }
+    },
+    {
+      "when": "Крылья Стимпанка",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/steampunk_wings.png"
+      }
+    },
+    {
+      "when": "Steampunk Wings",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/steampunk_wings.png"
+      }
+    },
+    {
+      "when": "Плащ",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/cape.png"
+      }
+    },
+    {
+      "when": "Cape",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/cape.png"
+      }
+    },
+    {
+      "when": "Крылья кукурузника",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/kukuruznik.png"
+      }
+    },
+    {
+      "when": "Kukurznik's wings",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/kukuruznik.png"
+      }
+    },
+    {
+      "when": "Лицензия пилота",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/pilot_license.png"
+      }
+    },
+    {
+      "when": "Pilot License",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/pilot_license.png"
+      }
+    },
+    {
+      "when": "Термический Ранец",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/thermal_thruster.png"
+      }
+    },
+    {
+      "when": "Thermal Thruster",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/thermal_thruster.png"
+      }
+    },
+    {
+      "when": "Жёлтый шарф",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/yellow_scarf.png"
+      }
+    },
+    {
+      "when": "Yellow Scarf",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/yellow_scarf.png"
+      }
+    },
+    {
+      "when": "Ангельские Элитры",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/angel_elytra.png"
+      }
+    },
+    {
+      "when": "Огненные Элитры",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/fire_elytra.png"
+      }
+    },
+    {
+      "when": "Скалковые Элитры",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/sculk_elytra.png"
+      }
+    },
+    {
+      "when": "Элитра Огня душ",
+      "child": {
+        "type": "rpt:apply",
+        "value": "lw:rpt/swappers/wings/soulfire_elytra.png"
+      }
+    }
+  ]
+}
