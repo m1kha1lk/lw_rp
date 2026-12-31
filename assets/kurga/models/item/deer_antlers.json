@@ -1,0 +1,279 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "kurga:item/deer_antlers",
+		"particle": "kurga:item/deer_antlers"
+	},
+	"elements": [
+		{
+			"from": [
+				8,
+				9,
+				3
+			],
+			"to": [
+				8,
+				16,
+				6
+			],
+			"faces": {
+				"east": {
+					"uv": [
+						10.0,
+						0.0,
+						13.0,
+						7.0
+					],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [
+						13.0,
+						0.0,
+						10.0,
+						7.0
+					],
+					"texture": "#0"
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				10,
+				3
+			],
+			"to": [
+				0,
+				16,
+				6
+			],
+			"faces": {
+				"east": {
+					"uv": [
+						10.0,
+						7.0,
+						13.0,
+						13.0
+					],
+					"texture": "#0"
+				},
+				"west": {
+					"uv": [
+						13.0,
+						7.0,
+						10.0,
+						13.0
+					],
+					"texture": "#0"
+				}
+			}
+		},
+		{
+			"from": [
+				0,
+				16,
+				3
+			],
+			"to": [
+				8,
+				16,
+				6
+			],
+			"faces": {
+				"up": {
+					"uv": [
+						0.0,
+						10.0,
+						8.0,
+						13.0
+					],
+					"texture": "#0"
+				},
+				"down": {
+					"uv": [
+						0.0,
+						13.0,
+						8.0,
+						10.0
+					],
+					"texture": "#0"
+				}
+			}
+		},
+		{
+			"from": [
+				-10,
+				11,
+				4.5
+			],
+			"to": [
+				0,
+				21,
+				4.5
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0.0,
+						0.0,
+						10.0,
+						10.0
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						10.0,
+						0.0,
+						0.0,
+						10.0
+					],
+					"texture": "#0"
+				}
+			}
+		},
+		{
+			"from": [
+				8,
+				11,
+				4.5
+			],
+			"to": [
+				18,
+				21,
+				4.5
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						10.0,
+						0.0,
+						0.0,
+						10.0
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						0.0,
+						0.0,
+						10.0,
+						10.0
+					],
+					"texture": "#0"
+				}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [
+				-130.5,
+				0,
+				-180
+			],
+			"translation": [
+				-4,
+				0,
+				-9.25
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				-130.5,
+				0,
+				-180
+			],
+			"translation": [
+				4,
+				0,
+				-9.25
+			]
+		},
+		"firstperson_righthand": {
+			"rotation": [
+				-10.52,
+				-39.72,
+				-4.09
+			],
+			"translation": [
+				-2,
+				-3.25,
+				7.5
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-10.52,
+				-39.72,
+				-4.09
+			],
+			"translation": [
+				-8.25,
+				-3.25,
+				2
+			]
+		},
+		"ground": {
+			"translation": [
+				3.5,
+				0,
+				3.5
+			]
+		},
+		"gui": {
+			"rotation": [
+				19.25,
+				-42,
+				0
+			],
+			"translation": [
+				0.5,
+				-5.75,
+				0
+			]
+		},
+		"head": {
+			"rotation": [
+				0,
+				-180,
+				0
+			],
+			"translation": [
+				-7.5,
+				-7.75,
+				-7
+			],
+			"scale": [
+				1.89,
+				1.89,
+				1.89
+			]
+		},
+		"fixed": {
+			"rotation": [
+				0,
+				-180,
+				0
+			],
+			"translation": [
+				-12,
+				-8.25,
+				-22
+			],
+			"scale": [
+				3,
+				2.96,
+				2.93
+			]
+		},
+		"on_shelf": {
+			"translation": [
+				3.5,
+				0,
+				4
+			]
+		}
+	}
+}

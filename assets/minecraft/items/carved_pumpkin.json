@@ -3174,6 +3174,20 @@
           "type": "minecraft:model",
           "model": "starwarslw:item/x-wing_pilot_helmet"
         }
+      },
+      {
+        "when": "Рога оленя",
+        "model": {
+          "type": "minecraft:model",
+          "model": "kurga:item/deer_antlers"
+        }
+      },
+      {
+        "when": "Цилиндр снеговика",
+        "model": {
+          "type": "minecraft:model",
+          "model": "kurga:item/snowman_top_hat"
+        }
       }
     ],
     "fallback": {
